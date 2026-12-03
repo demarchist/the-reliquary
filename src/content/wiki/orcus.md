@@ -39,3 +39,7 @@ The Balgura Prophecy foretells his return: *"The Planet Born Dead waxes... The G
 ## The Cosmic Threat
 
 Mordenkainen warned that Orcus and his servants had made a concentrated effort to neutralise anyone powerful enough to oppose them — the archmage's own imprisonment in Barovia was part of the greater plan. Even [[vecna|Vecna]], operating independently on [[al-askar|Al Askar]], resists the role — his delusions of grandeur will not let him accept that he is a slave to Orcus. As Lemerlais laid it out plainly: Atropos and Orcus would not stop with one planet — they would hunt anyone powerful enough to oppose them.
+
+## The Dark Father
+
+Beneath [[helioglabulus|Helioglabulus]], [[queen-concetinna-frostmantle|Queen Concetinna]], whom the party suspects is [[malcathet|Malcathet]], called on Orcus as her "Dark Father." Her voice was powerful but pleading, and the prayer brought a wave of blood pouring down the catacomb tunnel behind her. She prayed to him again to counterspell [[feanon-serinde|Fëanon]]'s Teleport, and that time the answer fell short.

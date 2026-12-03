@@ -69,3 +69,7 @@ The fingerprint was eventually tested rather than merely studied. [[Jack Mayer J
 [[Cirrus Al Kayan|Cirrus]] identified it as [[Malcathet]], the Succubus Demon Lord and Mother of Vampires. His recognition narrows the earlier possibilities without fully explaining the mechanism. The mark may have been placed or awakened when Concetinna handled the sword for the Thayan delegation; it may be an anchor, a seal, a point of possession, or a channel of observation. What it is not is an inert imperfection.
 
 The Ashbringer is consequently both weapon and compromised ground. Its sunlight remains one of the party's best answers to vampires, yet a power associated with their creation can look out through its crystal and overrule reality-changing magic. Until the mark is understood, drawing the blade may also invite the enemy into every room it is meant to protect.
+
+## Snuffed Out
+
+[[jack-mayer-johnson-mathews|JmJm]] drew the Ashbringer in the catacombs beneath Helioglabulus, and it blazed with sunshine except for one darkened speck on the blade. It burned the vampires until a great arm of shadow reached out of the dark and snuffed it out. JmJm rekindled it, but the bearded vampire in eastern robes rose from the floor and used a Command spell to make him drop it, and [[queen-concetinna-frostmantle|the Queen]] picked it up between two fingers like a soiled cloth and tossed it away. The party won the scramble to recover it.

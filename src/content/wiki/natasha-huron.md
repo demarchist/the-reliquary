@@ -3,9 +3,9 @@ title: "Natasha Huron"
 category: "People"
 aliases: ["Natasha", "Lady Natasha"]
 firstAppearance: "chapter-15-session-03"
-description: "Scion of House Huron in Helioglabulus — a striking young noblewoman with an entrancing pale beauty who invited Cirrus to the House Huron soirée."
+description: "Scion of House Huron in Helioglabulus — a striking young noblewoman with an entrancing pale beauty who invited Cirrus to the House Huron soirée, and later revealed herself as a Shaa'barid vampire in the catacombs beneath the castle."
 race: "Human"
-status: "Alive"
+status: "Undead"
 affiliation: "house-huron"
 home: "helioglabulus"
 image: "/images/natasha-huron.png"
@@ -25,3 +25,7 @@ She has black shimmering hair tied and pierced through with clasps of precious m
 ## The Arena
 
 [[aliyah-faen-tlabbar|Patches]] later discovered through gambling receipts that [[brusso-muskov|Lord Brusso Muskov]] had been in House Huron's private box at the arena just days before falling deathly ill — seated alongside Natasha. Whether she was an unwitting companion or something more deliberate remains unclear.
+
+## The Vampire
+
+Natasha's pallor was not merely a noblewoman's complexion. When the vampires of Helios attacked the party in [[catacombs-of-helioglabulus|the catacombs]] beneath the castle, a small bird tumbled through the dark air, twisted in a flash of static lightning, and landed as the beautiful pale woman [[cirrus-al-kayan|Cirrus]] knew as Lady Huron. She threw a blast of lightning, and the wave of charm magic that rolled off her marked her as a Shaa'barid vampire. She fought alongside [[brusso-muskov|Lord Muskov]], whom she had sat beside in the arena box days before his illness, now risen as a vampire himself.

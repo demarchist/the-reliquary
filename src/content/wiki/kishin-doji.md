@@ -39,3 +39,7 @@ At the end, she tried to flee. Faerie Fire revealed her, and the party cornered 
 ## Her Court's Secret
 
 Her dining halls hid a second room, where five Oni blew opium smoke into the faces of twenty enthralled humans, each wearing the holy symbol of [[Kelemvor]]. They were the missing Warlock Knights of the [[Crimson Dawn Knights|Crimson Dawn]], gorging on a feast of human flesh while their bodies slowly turned porcine and grotesquely fat. The party attacked them on sight. When the Mirage Arcane failed with her death, the knights lay unconscious on the stone floor of the Helios Palace catacombs, and her private chamber receded into a mausoleum holding three black coffins.
+
+## The Silks
+
+What her court had been for became clearer after her death. In the mausoleum alcoves near her chamber, the party found humans tied to the ceiling with red and gold silks, covered in small cuts and tortures and bleeding onto coffins below. Several had huge blistered goiters, each holding a gestating Oni fetus. The party cut the growths away and freed the victims. All the silks dissolved but one, which [[gundren-rockseeker|Gundren]] kept; it is plainly magical. [[aliyah-faen-tlabbar|Patches]] also found a Cubic Gate in the catacomb, and the party took another extending blade from the Queen's body.

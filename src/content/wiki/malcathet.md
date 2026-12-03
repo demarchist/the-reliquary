@@ -29,3 +29,7 @@ The fingerprint therefore behaves less like damage than an anchor, seal, or poin
 Cirrus's recognition establishes the being he believed he saw; it does not yet establish the exact relationship between Malcathet and the Queen. Concetinna could be Malcathet in mortal shape, a willing or unwilling vessel, a projection the demon uses, or simply the most useful face with which to answer the party. The session ends before any of those possibilities can be tested.
 
 What is clearer is the scale of the opposition. The crisis in [[helioglabulus|Helioglabulus]] is not merely a vampire conspiracy protected by compromised nobles. A demon lord can reach through its most potent anti-vampire weapon and veto reality-changing magic. The party's best tool may also be a door through which its enemy is watching.
+
+## The Queen in the Catacombs
+
+The party met the presence again beneath [[helioglabulus|Helioglabulus]], this time in [[queen-concetinna-frostmantle|Concetinna]]'s body. After the party took [[gaddock|Gaddock]]'s coffin, the Queen arrived at the head of a host of vampires, and the group now suspects she is Malcathet in truth, an ally of [[orcus|Orcus]]. She called on Orcus as her "Dark Father" for a wave of blood, and later prayed to him again to counterspell [[feanon-serinde|Fëanon]]. Both answers were powerful; neither stopped the party from escaping.
