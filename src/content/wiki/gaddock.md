@@ -3,10 +3,10 @@ title: "Gaddock"
 category: "People"
 aliases: ["Gabbock"]
 firstAppearance: "chapter-06-session-01"
-description: "Tark's beloved adoptive master — a monk enslaved by Zhengyi, rescued, and then turned into a vampire by the Lich-King to become an unwitting instrument of the enemy."
+description: "Tark's beloved adoptive master — a monk enslaved by Zhengyi and turned into a vampire, until the party burned him to ash beneath Helioglabulus and trapped his soul with his coffin in Cirrus's Demiplane."
 race: "Human"
 class: "Monk"
-status: "Undead"
+status: "Destroyed (soul trapped)"
 ---
 
 Gaddock is [[tark|Tark]]'s adoptive father and the man who shaped the halfling into a monk. His fate — from enslaved prisoner to undead thrall — forms one of the most devastating emotional arcs of the party's time in [[underdark|the Underdark]].
@@ -59,7 +59,7 @@ The logic stilled Tark's hand, though it did nothing to ease his grief. The grou
 
 In the Halls of the Present at [[gravenhollow|Gravenhollow]], [[horatio-von-bumidere|Buumi]] sought out Gaddock's coffin and saw a human-wrought catacomb of ancient tombs and vaults, crawling with hundreds of small, tusked, baby-like Oni fighting, devouring the weakest among them, and shapeshifting as they learned their powers. The infant fiends crowded a well-kept section of the catacombs but kept clear of three black coffins in a large vaulted chamber — Gaddock's resting place, and, the group suspects, the resting places of the Queen and the [[vampire-knight-of-frostmoore|Vampire Knight]] as well.
 
-The party later entered [[The Catacombs of Helioglabulus|the catacombs]] through Helios's sewers and found the same combination of human tombs, infant Oni, and organised necromancy. With the death of [[Kishin Doji]] and the collapse of the *Mirage Arcane* over her court, the party found a mausoleum with three black coffins in its centre and liquid dripping onto their lids. They have not yet opened one or verified which coffin belongs to whom, but the vault Buumi saw is now a real place.
+The party later entered [[The Catacombs of Helioglabulus|the catacombs]] through Helios's sewers and found the same combination of human tombs, infant Oni, and organised necromancy. With the death of [[Kishin Doji]] and the collapse of the *Mirage Arcane* over her court, the party found a mausoleum with three black coffins in its centre and liquid dripping onto their lids. The vault Buumi saw was a real place, and one of its three coffins proved to be his.
 
 ## The Reunion at Frostmoore
 
@@ -80,3 +80,15 @@ Nothing in the vision proves that Gaddock sent it. The promise of freedom does, 
 ## Role in the Story
 
 Gaddock's transformation represents [[zhengyi|Zhengyi]]'s cruelty at its most calculated. The Lich-King did not merely take a hostage; he converted one of Tark's most trusted relationships into a surveillance network, turning a father figure into an unwitting informant. The revelation shattered Tark's composure — he locked himself in a bathroom and demolished it while the party waited outside — and redefined his relationship to Zhengyi from obligation to something far more personal.
+
+## The Coffin Taken
+
+In the royal mausoleum beneath [[helioglabulus|Helios]], one of the three black coffins stood apart: older, decrepit, and poorly kept. [[tarkathee-daru|Tark]] was certain it was his master's and forced it open through several subtle curses and wards. The lid looked like light wood but lifted like iron. Inside was grave dirt glistening with old black blood. [[cirrus-al-kayan|Cirrus]], empowered by divine intervention from his goddess, cast *Demiplane* and dragged the coffin into it.
+
+## Ash
+
+Gaddock came for Tark out of the dark as the vampires of Helios attacked the party in the catacombs. He seized his student from behind, and the two fought viciously, both burning under the light of the [[ashbringer|Sunsword]] and [[gundren-rockseeker|Gundren]]'s helm. Tark reversed his master's gravity and fell with him, and with [[jack-mayer-johnson-mathews|JmJm]] clinging on, back into the mausoleum where Cirrus was working.
+
+There Tark grappled him, and JmJm killed the wounded vampire with the [[inkblade|Inkblade]]. Gaddock burned to ash. His soul drifted toward the coffin waiting in the Demiplane. The [[queen-concetinna-frostmantle|Queen]] teleported beside Cirrus to break the spell and failed, and Cirrus shut the pocket dimension with the vampire inside.
+
+Back at the Barony, Cirrus went to the [[fane-of-selune|Fane]] to prepare to open the Demiplane again, so the party can end Gaddock once and for all.

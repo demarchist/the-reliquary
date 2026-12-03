@@ -26,3 +26,7 @@ Investigation in [[helioglabulus|Helios]] has drawn an increasingly clear line b
 The soirée House Huron had been planning was postponed by Lord Muskov's death. A letter signed by Lady Huron — carried by a small talking white horse — reached [[cirrus-al-kayan|Cirrus]] at the Fane some days later: the Lord's body had lain in the Cathedral since his death, and it was time for his Wake and Burial. The [[queen-concetinna-frostmantle|Queen]] herself extended a personal invitation to Cirrus and his retainers.
 
 Given everything the group already knows about House Huron's ties to the Thayans, the Amnian weapons shipments, and the city's vampiric undercurrent, they are certain the invitation is a trap. They mean to attend anyway, once their preparations are finished.
+
+## The House's Scion Revealed
+
+The house's scion, [[natasha-huron|Natasha Huron]], came to the catacombs beneath the castle with the vampires of Helios and revealed herself as a Shaa'barid vampire. Whatever House Huron's role in the conspiracy, its heir is part of the Queen's host.

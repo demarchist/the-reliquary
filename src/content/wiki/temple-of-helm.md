@@ -15,3 +15,7 @@ The temple is a large, imposing structure with high walls and a tall, domed roof
 ## Purpose
 
 The temple is run by a group of devout followers of Helm who work tirelessly to provide aid and assistance to those in need. It serves as a beacon of hope and a place of refuge, open to all who seek help or guidance. The Temple of Helm is well-respected by the local population and is an important part of the community of Thunder Bluff.
+
+## The Crimson Dawn's Wounded
+
+After the party escaped the catacombs beneath [[helioglabulus|Helioglabulus]], [[horatio-von-bumidere|Buumi]] brought the two paladins rescued from the Oni's den to the temple for healing. They had been strung from the ceiling in silks above the coffins in [[catacombs-of-helioglabulus|the catacombs]], and were the only victims the party managed to save.

@@ -41,4 +41,10 @@ This is more than a secret lair. It is a second government under the capital—o
 
 When the party killed [[Kishin Doji]], the *Mirage Arcane* over [[The Court of Kishin Doji]] collapsed and showed what the lair had been built on: the plain stonework of the Helios Palace crypt. The Oni Queen's private chamber dissolved into a large mausoleum branching from the main catacomb. Three black coffins stood in its centre while liquid dripped onto their closed lids.
 
-This is the chamber [[Horatio Von Bumidere|Buumi]] saw at [[gravenhollow|Gravenhollow]]. It was hidden behind the court all along, which means the Oni's pleasure house and the Thayan workshop did more than share a threshold: both sat on the road to the coffins. The party has not yet opened one, and it is not yet confirmed whose they are.
+This is the chamber [[Horatio Von Bumidere|Buumi]] saw at [[gravenhollow|Gravenhollow]]. It was hidden behind the court all along, which means the Oni's pleasure house and the Thayan workshop did more than share a threshold: both sat on the road to the coffins. One, older and shabbier than the others, proved to be [[gaddock|Gaddock]]'s.
+
+## The Silks and the Ambush
+
+With the Oni Queen dead, the well-kept tombs began to darken: the corners filled with shadow, webs thickened, and the torches faded, as if a new darkness were moving in to replace her power. In the alcoves beside the mausoleum, humans hung from the ceiling in red and gold silks above coffins, tortured and bleeding onto the lids below. Several carried blistered goiters with Oni fetuses growing inside. The party cut them down; only two, both paladins, were saved.
+
+When [[cirrus-al-kayan|Cirrus]] began taking the coffins with *Demiplane*, the torches died and the vampires of Helios attacked out of the dark: zombies, thralls, a risen [[brusso-muskov|Lord Muskov]], the [[vampire-knight-of-frostmoore|Vampire Knight of Frostmoore]], [[natasha-huron|Natasha Huron]], [[gaddock|Gaddock]], and finally [[queen-concetinna-frostmantle|Queen Concetinna]] herself, floating down a tunnel on a wave of blood. The party escaped by [[feanon-serinde|Fëanon]]'s Teleport, carrying Gaddock's coffin away in the Demiplane. The cursed Warlock Knights were left behind and are presumed dead.

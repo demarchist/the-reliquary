@@ -30,3 +30,5 @@ The distinction prevents an easy verdict on the whole institution. The Crimson D
 ## The Warlock Knights Found
 
 The Order's missing Warlocks of [[Kelemvor]] were found in [[The Court of Kishin Doji]], beneath the castle. Twenty of them sat in booths, enthralled by five Oni who blew opium smoke into their faces while they ate human flesh. Each still wore the holy symbol of Kelemvor, and each was slowly acquiring porcine features and ballooning in size. They were not dead, and not traitors. They were captives, and the change creeping over them echoed the cursed beast-man the party had killed in the sewers. After the party killed [[Kishin Doji]], they lay unconscious on the catacomb floor.
+
+[[horatio-von-bumidere|Buumi]] went to the cursed knights' aid as soon as the Oni Queen fell, but when the vampires of Helios attacked and the party fled by Teleport, the Warlock Knights were left behind. None made it out, and they are presumed dead. The party saved only two of the Oni's victims, both paladins, and Buumi took them to the [[temple-of-helm|Temple of Helm]] for healing.

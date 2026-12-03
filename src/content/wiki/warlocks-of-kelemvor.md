@@ -20,3 +20,5 @@ The order's command is jointly held by [[lord-aimu|Lord Aimu]] of the Paladin ha
 ## Fattened for the Table
 
 The Warlocks who vanished from the streets of [[helioglabulus|Helios]] were found in the second dining room of [[The Court of Kishin Doji]]: twenty of them, enthralled by opium smoke and feasting on human flesh while their bodies became porcine and enormously fat. The Order's detectors of the dark had been turned into a delicacy for the Oni, or a stock for something worse.
+
+They were not saved. When the vampires of Helios fell on the party in [[catacombs-of-helioglabulus|the catacombs]] and the group escaped by Teleport, the enthralled Warlocks were left behind. None made it out, and they are presumed dead.

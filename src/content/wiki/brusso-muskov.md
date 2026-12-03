@@ -3,9 +3,9 @@ title: "Brusso Muskov"
 category: "People"
 aliases: ["Lord Brusso", "Lord Muskov"]
 firstAppearance: "chapter-15-session-03"
-description: "Late Lord of House Muskov — found raving in a windowless bedroom before collapsing into a deathlike rictus. He died that night, tainted by necromancy, his spirit unable to return."
+description: "Late Lord of House Muskov — found raving in a windowless bedroom before collapsing into a deathlike rictus. He died that night, tainted by necromancy, his spirit unable to return, and later rose as a monstrous vampire beneath the castle."
 race: "Human"
-status: "Dead"
+status: "Undead"
 affiliation: "house-muskov"
 home: "helioglabulus"
 image: "/images/brusso-muskov.png"
@@ -39,3 +39,7 @@ Days later, [[house-huron|House Huron]] sent word that the body had lain in the 
 ## The Trail
 
 Investigation by [[aliyah-faen-tlabbar|Patches]] revealed that Lord Brusso had been in [[house-huron|House Huron]]'s private box at the arena just days before his illness — seated alongside [[natasha-huron|Lady Natasha Huron]]. His last public appearance before the Queen's summer party three weeks prior. The Thayans who recommended [[gaddock|Gaddock]] as his bodyguard had been staying at House Huron for weeks.
+
+## Risen
+
+Lord Muskov did not stay dead. When the vampires of Helios attacked the party in [[catacombs-of-helioglabulus|the catacombs]], he was among them: a stretched cadaver eight feet tall, his flesh torn and ripped. He pummelled [[tarkathee-daru|Tark]] in silence and bit the monk.
